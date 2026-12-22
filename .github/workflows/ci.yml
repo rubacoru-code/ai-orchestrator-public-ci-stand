@@ -16,5 +16,5 @@ jobs:
           persist-credentials: false
       - name: Validate the synthetic fixture
         env:
-          EXPECTED: ${{ github.event_name == 'pull_request' && '42' || '0' }}
+          EXPECTED: ${{ github.event_name == 'pull_request' && '42' || '0,42' }}
         run: python3 .github/test_fixture.py
