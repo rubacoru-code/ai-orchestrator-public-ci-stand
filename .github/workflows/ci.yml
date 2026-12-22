@@ -1,0 +1,20 @@
+name: Orchestrator sandbox CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  fixture:
+    name: orchestrator-ci
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate the synthetic fixture
+        env:
+          EXPECTED: ${{ github.event_name == 'pull_request' && '42' || '0' }}
+        run: python3 .github/test_fixture.py
