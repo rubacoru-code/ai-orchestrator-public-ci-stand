@@ -1,9 +1,9 @@
 name: Orchestrator sandbox CI
 on:
   push:
-    branches: [main]
+    branches: [orchestrator-ci-rework-validation]
   pull_request:
-    branches: [main]
+    branches: [orchestrator-ci-rework-validation]
 permissions:
   contents: read
 jobs:
