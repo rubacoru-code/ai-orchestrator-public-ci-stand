@@ -14,7 +14,7 @@ def main() -> int:
     parser.add_argument(
         "--push",
         action="store_true",
-        help="Run the fixture check in main branch mode (EXPECTED=0,42).",
+        help="Run the fixture check in main branch mode (EXPECTED=0,42) instead of pull request mode (EXPECTED=42).",
     )
     args = parser.parse_args()
 
