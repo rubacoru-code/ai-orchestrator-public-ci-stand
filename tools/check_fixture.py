@@ -8,6 +8,7 @@ import sys
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Run the fixture check in pull request mode by default (EXPECTED=42).",
+        epilog="Use --push for main branch mode (EXPECTED=0,42).",
     )
     parser.add_argument(
         "--push",
