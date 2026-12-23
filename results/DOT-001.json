@@ -1,1 +1,25 @@
-{"job_id":"DOT-001","status":"awaiting_result"}
+{
+  "job_id": "DOT-001",
+  "receipt": "f3a5a42db3ac",
+  "revision": "77615fa77d03ccb7c794778faf8adc4e808780ed",
+  "status": "completed",
+  "value": 42,
+  "pr_allowed": [
+    42
+  ],
+  "push_allowed": [
+    0,
+    42
+  ],
+  "pr_result": {
+    "mode": "pr",
+    "passed": true,
+    "exit_code": 0
+  },
+  "push_result": {
+    "mode": "push",
+    "passed": true,
+    "exit_code": 0
+  },
+  "analysis": "При VALUE=0 PR-проверка вернёт {\"mode\":\"pr\",\"passed\":false,\"exit_code\":1}; push-проверка останется успешной: {\"mode\":\"push\",\"passed\":true,\"exit_code\":0}. Проверка сравнивает AST файла с единственным разрешённым присваиванием; CI вызывает test_fixture.py непосредственно, а не JSON-обёртку. Источники: [counter.py](https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/blob/77615fa77d03ccb7c794778faf8adc4e808780ed/fixtures/counter.py), [test_fixture.py](https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/blob/77615fa77d03ccb7c794778faf8adc4e808780ed/.github/test_fixture.py), [check_fixture.py](https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/blob/77615fa77d03ccb7c794778faf8adc4e808780ed/tools/check_fixture.py), [ci.yml](https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/blob/77615fa77d03ccb7c794778faf8adc4e808780ed/.github/workflows/ci.yml). Назначено 23:48:48, фактическое начало 23:53:03 (UTC+03:00), задержка 4 мин 15 сек. JSON очереди и четыре файла прочитаны через облачный веб-доступ Dot. Только статический анализ: Work, Codex, субагенты, локальный ПК, исполнение кода, CI и изменения GitHub не использовались."
+}
