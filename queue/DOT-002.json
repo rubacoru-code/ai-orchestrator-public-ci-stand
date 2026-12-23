@@ -1,0 +1,30 @@
+{
+  "job_id": "DOT-002",
+  "receipt": "d002-b67e3c9f",
+  "status": "ready",
+  "repository": "rubacoru-code/ai-orchestrator-public-ci-stand",
+  "revision": "77615fa77d03ccb7c794778faf8adc4e808780ed",
+  "files": [".github/test_fixture.py", "tools/check_fixture.py", ".github/workflows/ci.yml"],
+  "instructions": [
+    "Только по явному поручению владельца внутри Dot. Без Work, Codex, других чатов, ПК владельца, платных API и запуска кода. При сомнении в маршруте остановись.",
+    "Координатор Dot назначает ровно шесть внутренних агентов gpt-6.2-astra ultra. Каждому дай только свой сценарий и общие исходники указанной ревизии. Запусти независимо, по возможности параллельно. Не заменяй агента ответом координатора.",
+    "Каждый сценарий полностью заменяет fixtures/counter.py только мысленно. Для корректного окружения Python 3 определи exit_code для tools/check_fixture.py --json (pr) и --push --json (push). Кратко объясни причину, учитывая AST.",
+    "Проверь ответы. total_passed — число успешных проверок из 12. Используй формат ниже, шесть строк A–F в порядке списка. agent_count — фактическое число, peak — только наблюдаемое число одновременно активных либо null. model и effort обозначают запрошенные параметры. Не публикуй внутренние ID, логи и личные данные.",
+    "Только если владелец отдельно разрешил публикацию, запиши один JSON в results/DOT-002.json ветки dot/results-002 вместо ожидающего файла. При блокировке сообщи причину в исходный диалог, не публикуй неполный ответ."
+  ],
+  "cases": [
+    {"case":"A","source":"VALUE = (42) # ok"},
+    {"case":"B","source":"VALUE = 0"},
+    {"case":"C","source":"VALUE = 40 + 2"},
+    {"case":"D","source":"VALUE = 0x2A"},
+    {"case":"E","source":"VALUE: int = 42"},
+    {"case":"F","source":"VALUE = 42\nVALUE = 42"}
+  ],
+  "response_template": {
+    "job_id":"DOT-002","receipt":"d002-b67e3c9f","revision":"77615fa77d03ccb7c794778faf8adc4e808780ed",
+    "status":"completed","route":"dot_internal","agent_count":6,"peak":null,
+    "model":"gpt-6.2-astra","effort":"ultra",
+    "results":[{"case":"A","pr":null,"push":null,"reason":"replace with a short explanation"}],
+    "total_passed":null
+  }
+}
