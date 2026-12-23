@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-astra",
+  "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
+  "title": "Проверка очереди",
+  "effort": "ultra",
+  "job_id": "DOT-003",
+  "status": "ready",
+  "receipt": "e6563da7c5ec9b45684deeee",
+  "criteria": "Сложи числа [178, 319, -46, 282]. Запиши сумму в total, вычисление в summary и result.",
+  "agent_count": 1,
+  "response_template": {
+    "peak": null,
+    "route": "dot_internal",
+    "total": null,
+    "agents": [
+      {
+        "role": "lead",
+        "model": "GPT-6.2 Astra Ultra",
+        "result": "Replace with result"
+      }
+    ],
+    "job_id": "DOT-003",
+    "status": "completed",
+    "receipt": "e6563da7c5ec9b45684deeee",
+    "summary": "Replace with conclusion"
+  }
+}
