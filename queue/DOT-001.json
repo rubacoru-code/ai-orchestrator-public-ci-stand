@@ -1,0 +1,31 @@
+{
+  "job_id": "DOT-001",
+  "status": "ready",
+  "receipt": "f3a5a42db3ac",
+  "repository": "rubacoru-code/ai-orchestrator-public-ci-stand",
+  "revision": "77615fa77d03ccb7c794778faf8adc4e808780ed",
+  "files": [
+    "fixtures/counter.py",
+    ".github/test_fixture.py",
+    "tools/check_fixture.py",
+    ".github/workflows/ci.yml"
+  ],
+  "instructions": [
+    "Работай только внутри Dot. Без Work, Codex, локального ПК и субагентов. Если маршрут не подтверждён, остановись.",
+    "Прочитай указанные файлы на заданной ревизии. Только статический анализ. Не выполняй код, не изменяй GitHub и не запускай CI.",
+    "Определи VALUE и допустимые значения для PR и push. Предскажи JSON для tools/check_fixture.py --json и tools/check_fixture.py --push --json. Объясни, что изменится, если VALUE станет 0.",
+    "Верни один JSON в исходный диалог Dot. Скопируй receipt и revision из задания. При недоступности файлов верни status blocked и reason. Не выдумывай данные."
+  ],
+  "response_template": {
+    "job_id": "DOT-001",
+    "receipt": null,
+    "revision": null,
+    "status": "completed",
+    "value": null,
+    "pr_allowed": [],
+    "push_allowed": [],
+    "pr_result": {},
+    "push_result": {},
+    "analysis": ""
+  }
+}
