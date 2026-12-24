@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-astra",
+  "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
+  "title": "Concurrent arithmetic batch 04",
+  "effort": "ultra",
+  "job_id": "DOT-04-09ed7a201bb0c5a0",
+  "status": "ready",
+  "receipt": "630c8c5d7e07bd9a215ead7c",
+  "criteria": "Exactly six real internal GPT-6.2 Astra Ultra agents including lead A. Dispatch B-F concurrently before solving A. Each sums one row and cross-checks it. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. In each agents[].result put label=sum and observed UTC work times in this format: A=123 start=YYYY-MM-DDThh:mm:ss.sssZ end=YYYY-MM-DDThh:mm:ss.sssZ source=runtime. Use start=unknown end=unknown source=unknown for unavailable telemetry. Never estimate or invent timestamps. In summary include all six label=sum pairs separated by spaces and actual job start_utc=ISO8601Z or start_utc=unknown. Set total to grand sum. Report measured concurrent peak or null, never infer from team size. Use response_template plus nonce per subscription. A: 148+875+953+510+662+611+360+679 B: 653+483+972+813+221+878+740+967 C: 617+142+431+678+206+763+486+504 D: 406+820+230+862+218+880+482+183 E: 130+817+606+164+934+212+249+904 F: 963+191+749+180+604+783+690+309",
+  "agent_count": 6,
+  "response_template": {
+    "peak": null,
+    "route": "dot_internal",
+    "total": null,
+    "agents": [
+      {
+        "role": "lead",
+        "model": "GPT-6.2 Astra Ultra",
+        "result": "Replace with result"
+      }
+    ],
+    "job_id": "DOT-04-09ed7a201bb0c5a0",
+    "status": "completed",
+    "receipt": "630c8c5d7e07bd9a215ead7c",
+    "summary": "Replace with conclusion"
+  }
+}
