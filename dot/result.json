@@ -1,4 +1,42 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": 59825,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A=10909 subtotals=3626,4036,3247; crosscheck=1816+1305+2362+2231+2088+1107; verified A–F and total=59825; start=unknown end=unknown source=unknown"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "B=10390 subtotals=3666,2948,3776; crosscheck=1545+2401+1607+2271+1175+1391; start=unknown end=unknown source=unknown"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "C=7716 subtotals=2384,2802,2530; crosscheck=946+2194+1083+651+1482+1360; start=unknown end=unknown source=unknown"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "D=10373 subtotals=3305,3041,4027; crosscheck=1991+1677+2115+1339+1706+1545; start=unknown end=unknown source=unknown"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "E=10299 subtotals=4046,3329,2924; crosscheck=1883+2091+1680+1735+1637+1273; start=unknown end=unknown source=unknown"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "F=10138 subtotals=3668,3906,2564; crosscheck=1756+1571+1700+1834+1753+1524; start=unknown end=unknown source=unknown"
+    }
+  ],
   "job_id": "DOT-04-b4c0de6e2ac4973b",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "f13b842629df5c5f469169ab",
+  "summary": "A=10909 B=10390 C=7716 D=10373 E=10299 F=10138. Руководитель независимо перепроверил все подытоги и суммы двумя группировками. Расхождений нет. Общая сумма 59825 также подтверждена суммированием соответствующих блоков: 20695+20062+19068=59825. Фактически выполнено шесть вызовов внутреннего запуска с параметрами model=gpt-6.2-astra effort=ultra, без вложенных команд. Снимки реестра диспетчера: RUNNING сразу после шестого вызова {F}; при повторном снимке примерно 13:43:44 UTC {F}; A–E к этим наблюдениям завершились. После передачи ответов на сверку RUNNING {A}, исполнители завершены. Наблюдавшийся пик=1; диспетчер, завершённые и ожидающие участники исключены. Это не доказывает последовательное выполнение: точный пик неизвестен. start_utc=unknown; отдельная телеметрия фактической модели, уровня и времени работы недоступна.",
+  "nonce": "e6c9737a05a776417c7c13b0"
 }
