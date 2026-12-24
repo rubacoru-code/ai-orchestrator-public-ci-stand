@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "Synthetic arithmetic batch 08",
+  "title": "Concurrent arithmetic batch 08",
   "effort": "ultra",
-  "job_id": "DOT-08-4c66504e050d3f5f",
+  "job_id": "DOT-08-02ba223ccefcdfde",
   "status": "ready",
-  "receipt": "9db6799031301166c47efe53",
-  "criteria": "Use exactly six internal GPT-6.2 Astra Ultra agents including lead A. Assign B-F concurrently if possible. No separate ChatGPT, Work, Codex, code, PR or retries. Each agent sums one row and writes its label and sum in result. In summary include all six label=sum pairs like A=123, separated by spaces. Include actual work start as start_utc=ISO8601 if observed, otherwise start_utc=unknown. Set total to the sum of all rows. A=277+239+465 B=314+258+454 C=351+277+443 D=388+296+432 E=425+315+421 F=462+334+410",
+  "receipt": "093653ac11bf0a01175fc2fa",
+  "criteria": "Exactly six real internal GPT-6.2 Astra Ultra agents including lead A. Dispatch B-F concurrently before solving A. Each sums one row and cross-checks it. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. In each agents[].result put label=sum and observed UTC work times in this format: A=123 start=YYYY-MM-DDThh:mm:ss.sssZ end=YYYY-MM-DDThh:mm:ss.sssZ source=runtime. Use start=unknown end=unknown source=unknown for unavailable telemetry. Never estimate or invent timestamps. In summary include all six label=sum pairs separated by spaces and actual job start_utc=ISO8601Z or start_utc=unknown. Set total to grand sum. Report measured concurrent peak or null, never infer from team size. Use response_template plus nonce per subscription. A: 974+518+667+294+626+395+629+130 B: 216+336+289+677+134+520+423+387 C: 638+433+461+815+479+222+619+809 D: 379+657+801+739+866+840+289+152 E: 725+211+582+772+860+165+160+471 F: 133+257+159+777+689+923+837+383",
   "agent_count": 6,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-08-4c66504e050d3f5f",
+    "job_id": "DOT-08-02ba223ccefcdfde",
     "status": "completed",
-    "receipt": "9db6799031301166c47efe53",
+    "receipt": "093653ac11bf0a01175fc2fa",
     "summary": "Replace with conclusion"
   }
 }
