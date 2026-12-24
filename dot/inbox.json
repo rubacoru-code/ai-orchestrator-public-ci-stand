@@ -1,13 +1,13 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "Staffing audit batch 03",
+  "title": "[DOT ISSUE PR PILOT] BUILD",
   "effort": "ultra",
-  "job_id": "DOT-03-fdec22e7c2801722",
+  "job_id": "DOT-03-4bfa25589891b17b",
   "status": "ready",
-  "receipt": "6f849432fedaa4251a6851c1",
-  "criteria": "Synthetic staffing audit. Dot only dispatches. Launch six distinct internal GPT-6.2 Astra Ultra subagents A (lead) and B-F promptly in parallel. Give each its complete assignment in its FIRST message; begin work immediately. No readiness phase, start signal, later messages to agents, retries, replacements or nested agents. A owns A and provides the verification rule for the team in its single answer. Each independently completes and verifies its own work. No code, external jobs, paid APIs or artificial delays. Target 3-5 minutes of substantive work per person. Finish when verified.\nEach letter has THREE independent 8 by 8 shift cost matrices separated by spaces. Slash separates rows. Each digit is one cost. Assign each worker (row) to one distinct shift (column 1-8) minimizing total cost. For EACH matrix give:\n1. Optimal permutation of columns in row order as eight digits, and cost.\n2. Cheapest DIFFERENT permutation and cost (ties allowed). Check by excluding each chosen edge in turn and minimizing across exclusions or equivalent exact method.\n3. Certify the optimum with integer row and column potentials u,v: every u_i+v_j <= cost_ij and equality for selected cells. Verify all cells and both totals independently.\nEach result under 400 chars: letter=sum of THREE optimal costs, then three lines in order formatted perm:cost alt:cost u=comma-list v=comma-list. Include actual work start/end UTC if available else unknown.\nDot passively observe registry immediately after each launch, during work and at completions. Record ordered RUNNING sets, source, UTC work intervals if available and individual final states/errors even if blocked. Exclude waiting, queued, dispatch and review. Never invent times or infer computational overlap from RUNNING. Use response_template plus nonce. Summary under 2000 chars with outcomes, observations and A=sum B=sum etc. Total=sum of six subtotals. Peak observed or null. Preserve partial evidence in summary on failure.\nUse actual UTC timestamps with date and seconds for EVERY agent when available, record the source and uncertainty. Record snapshot UTC if available. Preserve completed labels and errors even if blocked; never count a preliminary answer as completed.\nA 11133848/12382727/13969995/95812416/71888527/83539591/74284946/38559123 44138838/91635478/13576545/71548337/37866795/89619968/13577867/77351117 72482455/33343721/85839538/37722487/78727117/66139864/42571174/96381336\nB 99629315/19254451/15679549/39339866/84367254/12861379/27587367/27684743 89397562/42477752/39762264/31825477/72591532/56617862/67728894/89253296 17976294/81223498/73889684/33719479/79464777/97234848/55261998/96726342\nC 35244817/48463784/92776327/84928162/67557131/25571779/74316816/74333218 68823438/89339212/91519129/69824868/69471167/29315886/36698966/16297849 64831177/62737542/18772926/43131474/61813941/72223911/25128578/78124163\nD 39118165/24767971/99269723/81293179/12647951/61854342/23523969/38586356 36494651/82293882/44191117/25213294/17533391/57746176/85359859/62154296 92731558/45485538/55513144/29931766/67369568/68146618/55768327/85451788\nE 64326781/53843936/21739825/93799736/18931317/69836648/11712965/29239263 41924496/13889657/46986956/17259769/18297983/16697212/12898118/18444951 73261296/49761941/42882947/92147585/53339371/57483783/81386854/99482231\nF 64935191/92499853/79488699/89961994/12289617/68663388/14267661/76951218 54655367/97294598/85424782/37446582/46845455/66486144/79348482/75351956 22942514/93154564/26116294/61928982/47939376/53798317/91937582/44586947",
-  "agent_count": 6,
+  "receipt": "2cc4f97f5206ff13286a3855",
+  "criteria": "Issue #8 in rubacoru-code/ai-orchestrator-public-ci-stand. Read the live issue and inspect main. Change only README.md in dot/issue-pr-pilot-8. Open a single PR against main, referencing Closes #8. Return PR=<number> HEAD=<sha>. Do not merge.",
+  "agent_count": 1,
   "response_template": {
     "peak": null,
     "route": "dot_internal",
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-03-fdec22e7c2801722",
+    "job_id": "DOT-03-4bfa25589891b17b",
     "status": "completed",
-    "receipt": "6f849432fedaa4251a6851c1",
+    "receipt": "2cc4f97f5206ff13286a3855",
     "summary": "Replace with conclusion"
   }
 }

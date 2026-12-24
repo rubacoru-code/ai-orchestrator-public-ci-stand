@@ -1,42 +1,4 @@
 {
-  "peak": 6,
-  "route": "dot_internal",
-  "total": 288,
-  "agents": [
-    {
-      "role": "lead",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "A=41 start=2026-12-24T16:17:16Z end=2026-12-24T16:17:49Z\n25147836:11 45172836:12 u=1,1,1,0,1,1,2,1 v=0,0,0,1,1,0,1,0\n32768415:17 32678415:18 u=0,0,1,0,3,1,1,-2 v=0,1,1,0,3,3,3,2\n28417365:13 28714365:14 u=2,1,3,2,1,1,1,1 v=1,0,0,0,0,0,0,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "B=56 start=2026-12-24T16:17:23Z end=2026-12-24T16:17:55Z\n73142568:18 78143265:18 u=1,2,3,3,3,1,4,4 v=-2,1,0,0,0,-1,0,-1\n31527846:19 32517846:19 u=3,3,2,2,1,3,4,2 v=1,-1,0,-2,0,0,2,-1\n12843756:19 12845736:20 u=1,2,4,1,4,2,1,2 v=0,-1,0,0,0,1,2,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "C=40 start=2026-12-24T16:17:29Z end=2026-12-24T16:18:00Z\n31268547:13 35268147:13 u=1,3,2,1,1,1,1,1 v=1,0,1,0,0,0,0,0\n78256413:17 57246183:18 u=3,1,1,4,1,3,4,2 v=-1,0,0,-2,0,0,0,1\n62158734:10 68152734:10 u=2,2,1,2,1,1,2,2 v=0,0,-1,0,-1,-1,0,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "D=48 start=2026-12-24T16:17:35Z end=2026-12-24T16:18:09Z\n48731256:14 38751246:14 u=0,1,1,1,1,1,1,3 v=0,0,1,1,2,0,1,0\n82541673:13 85741632:13 u=1,1,-1,1,1,1,3,1 v=0,1,0,0,2,0,2,0\n21843765:21 27418365:21 u=1,3,-1,1,3,1,2,1 v=1,1,0,2,0,1,0,5"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "E=52 start=2026-12-24T16:17:42Z end=2026-12-24T16:18:06Z\n85276413:17 85271643:18 u=1,3,1,3,1,3,1,0 v=0,0,2,0,0,2,0,0\n42513768:17 42531768:17 u=1,3,4,3,3,1,1,1 v=-2,0,-1,1,2,0,0,0\n65734128:18 58734126:18 u=1,1,2,1,1,3,1,1 v=2,0,0,2,0,1,2,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "F=51 start=2026-12-24T16:17:51Z end=2026-12-24T16:18:21Z\n42351687:16 62351487:17 u=1,2,4,1,1,3,1,1 v=0,0,0,2,0,0,0,0\n23417685:20 23817645:22 u=3,2,2,2,3,1,2,1 v=1,1,0,0,0,0,2,0\n53426781:15 53486721:15 u=1,1,1,1,3,1,1,4 v=0,0,0,0,1,0,0,1"
-    }
-  ],
-  "job_id": "DOT-03-fdec22e7c2801722",
-  "status": "completed",
-  "receipt": "6f849432fedaa4251a6851c1",
-  "summary": "A=41 B=56 C=40 D=48 E=52 F=51. Six independent internal Astra Ultra launches (configured model/effort); A lead supplied team verification rule, B–F executors; all six final completed, no errors or replacements. Each provided optimum/alternative and dual potentials; A's rule: check both permutation totals and dual feasibility/equality; remove forced matches among tight edges to establish uniqueness, then certify runner-up gap. F2 additionally excluded zero/unit-slack cycles. No subsequent messages to agents, per assignment. start_utc=2026-12-24T16:17:07Z (dispatcher clock immediately before first launch; first agent work observed at 16:17:16Z). Individual UTC start/end are agent-reported clock observations, second resolution; not independent runtime lifecycle telemetry. Ordered registry RUNNING sets (Dot excluded): A; AB; ABC; ABCD; ABCDE; ABCDEF (clock immediately after last snapshot 2026-12-24T16:17:47Z); BCDEF (16:18:01Z check); DEF (16:18:08Z check); F (16:18:14Z check); empty after final completion. Earlier launch snapshots exact times unknown. Peak=6 observed registry RUNNING, not proof of six simultaneous computation; A's observed end precedes F's observed work start. No code, external jobs, paid APIs or deliberate delays.",
-  "nonce": "1f39bcc316af8e66f8ddfa3c"
+  "job_id": "DOT-03-4bfa25589891b17b",
+  "status": "awaiting_result"
 }
