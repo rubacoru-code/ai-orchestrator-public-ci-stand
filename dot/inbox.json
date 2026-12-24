@@ -1,0 +1,137 @@
+{
+  "job_id": "DOT-08-E2E-001",
+  "receipt": "f0e6098e02205c456b822b31",
+  "status": "ready",
+  "title": "Six independent weighted totals",
+  "criteria": "Each internal agent A-F computes one row: sum of quantity * price for all pairs. A is lead, B-F executors. Return agents in order with result strings A=123 etc. Total is the sum of all six. Summary must equal the signal nonce. Use the supplied template and no extra keys.",
+  "agent_count": 6,
+  "model": "gpt-6.2-astra",
+  "effort": "ultra",
+  "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
+  "response_template": {
+    "job_id": "DOT-08-E2E-001",
+    "receipt": "f0e6098e02205c456b822b31",
+    "route": "dot_internal",
+    "status": "completed",
+    "summary": "Replace with conclusion",
+    "total": null,
+    "peak": null,
+    "agents": [
+      {
+        "role": "lead",
+        "model": "GPT-6.2 Astra Ultra",
+        "result": "Replace with result"
+      }
+    ]
+  },
+  "rows": {
+    "A": [
+      [
+        9,
+        63
+      ],
+      [
+        18,
+        62
+      ],
+      [
+        1,
+        42
+      ],
+      [
+        11,
+        83
+      ]
+    ],
+    "B": [
+      [
+        17,
+        54
+      ],
+      [
+        18,
+        95
+      ],
+      [
+        13,
+        30
+      ],
+      [
+        8,
+        73
+      ]
+    ],
+    "C": [
+      [
+        17,
+        42
+      ],
+      [
+        19,
+        75
+      ],
+      [
+        4,
+        68
+      ],
+      [
+        10,
+        44
+      ]
+    ],
+    "D": [
+      [
+        15,
+        14
+      ],
+      [
+        4,
+        19
+      ],
+      [
+        10,
+        22
+      ],
+      [
+        3,
+        84
+      ]
+    ],
+    "E": [
+      [
+        7,
+        25
+      ],
+      [
+        11,
+        80
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        14,
+        86
+      ]
+    ],
+    "F": [
+      [
+        4,
+        75
+      ],
+      [
+        14,
+        20
+      ],
+      [
+        7,
+        92
+      ],
+      [
+        8,
+        93
+      ]
+    ]
+  }
+}
