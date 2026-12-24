@@ -1,4 +1,17 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A: Prepared README.md only; checked local CI commands, main/PR EXPECTED values and success behavior against workflow, validator and fixture at base main. Static verification only; no tests executed. start=2026-12-24T21:07:59Z end=2026-12-24T21:08:02Z (agent clock)."
+    }
+  ],
   "job_id": "DOT-03-4bfa25589891b17b",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "2cc4f97f5206ff13286a3855",
+  "summary": "PR=9 HEAD=4be4fda6435a987d345de3f2bc81bc7b802a8eb1",
+  "nonce": "90d9db61f414cd3c1ad40256"
 }
