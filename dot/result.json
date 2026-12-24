@@ -1,4 +1,42 @@
 {
+  "peak": null,
+  "route": "dot_internal",
+  "total": 276,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A=48 start=2026-12-24T16:18:31Z end=2026-12-24T16:18:57Z\n64782351:15 65784321:15 u=1,4,3,1,2,1,2,2 v=0,0,0,-1,-1,0,1,0\n47362851:17 56328471:18 u=1,-1,1,1,4,0,0,2 v=0,0,0,2,2,2,2,1\n21487536:16 61487235:16 u=4,3,1,1,1,2,1,1 v=0,0,0,0,2,0,0,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "B=43 start=2026-12-24T16:18:40Z end=2026-12-24T16:19:07Z\n47532618:12 47562318:13 u=2,1,3,1,1,1,1,2 v=0,0,0,0,0,0,0,0\n16345827:12 18345627:14 u=1,0,-1,1,3,1,1,0 v=1,0,2,0,0,2,1,0\n78654213:19 72654183:20 u=3,4,1,2,1,2,1,1 v=0,2,0,0,0,0,0,2"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "C=51 start=2026-12-24T16:18:48Z end=2026-12-24T16:19:11Z\n83216574:18 83215674:19 u=1,4,2,1,3,1,1,2 v=0,0,1,1,1,-1,0,1\n51468723:20 51268743:21 u=3,2,3,1,2,2,0,1 v=0,1,0,2,1,0,0,2\n46583271:13 46283571:14 u=1,2,3,2,1,1,1,2 v=0,0,0,0,0,0,0,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "D=41 start=2026-12-24T16:18:56Z end=2026-12-24T16:19:14Z\n78625143:14 48625713:14 u=0,2,2,1,2,1,2,1 v=0,0,0,1,0,0,2,0\n62375184:13 21376584:14 u=1,1,3,1,1,3,1,1 v=0,0,0,0,1,0,0,0\n38541762:14 18542763:14 u=1,2,1,1,1,2,4,1 v=0,0,0,0,0,1,0,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "E=43 start=2026-12-24T16:19:06Z end=2026-12-24T16:19:38Z\n18637245:14 38617245:15 u=2,1,1,2,1,1,1,2 v=0,0,3,0,0,0,0,0\n86753142:15 87653142:16 u=1,2,5,2,1,1,2,2 v=0,0,0,0,-1,0,0,0\n28167345:14 24167385:14 u=0,0,0,1,0,1,0,2 v=1,1,0,2,4,0,1,1"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "F=50 start=2026-12-24T16:19:13Z end=2026-12-24T16:19:40Z\n14287563:17 14283567:17 u=1,2,2,2,3,1,5,2 v=0,0,0,0,0,0,-1,0\n81542673:20 84512673:20 u=1,1,3,1,1,-1,1,1 v=0,1,1,5,2,2,0,1\n26354718:13 86354712:13 u=2,1,1,2,1,1,2,3 v=0,0,0,1,-1,0,0,0"
+    }
+  ],
   "job_id": "DOT-10-e7b161ced5f457b6",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "24d5daeea46412eba646b549",
+  "summary": "A=48 B=43 C=51 D=41 E=43 F=50; total=276. All six distinct internal launches accepted with requested model/effort; all six final states completed, no errors or retries. start_utc=2026-12-24T16:18:19Z (clock just before dispatch); agent-reported work intervals in UTC with second resolution, A/C/D/E explicitly clock readings, B/F source not separately specified; not scheduler-level execution telemetry. Ordered registry RUNNING snapshots excluding dispatcher: A; AB; ABC; ABCD; BCDE (A already returned); BCDEF (clock immediately afterward 16:19:16Z); EF (clock 16:19:29Z before repeat); empty (all completed). Earlier precise snapshot times unknown. Registry maximum 5, not a measure of computational overlap; peak=null. A supplied verification rule: distinct columns, costs, nonnegative reduced costs with equality on selected edges. For second-best ties, alternate witnesses certify; unique tight matchings certify cost+1 alternatives; B2 additionally excluded reduced-cost-one cycles for cost+2. F3 returned seven column potentials; the omitted last entry is forced to 0 by its selected row 8/column 8 equality (3-3), and that column satisfies all inequalities. This explicit formatting completion uses the lead's certificate rule, not a new assignment. No artificial delays.",
+  "nonce": "7247f96a2781f8a437f9183b"
 }
