@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "[DOT ISSUE PR PILOT] REVIEW",
+  "title": "[DOT ISSUE PR QUEUE] REVIEW",
   "effort": "ultra",
-  "job_id": "DOT-06-c68ce09e311975f3",
+  "job_id": "DOT-06-fda78baec1ba1637",
   "status": "ready",
-  "receipt": "40833e20bc4c4bdd7912e5e6",
-  "criteria": "Review PR #9 for Issue #8 in rubacoru-code/ai-orchestrator-public-ci-stand at HEAD 4be4fda6435a987d345de3f2bc81bc7b802a8eb1. Check the diff, exact CI run, command accuracy and Issue acceptance criteria. Publish one review with the DOT-06 marker and PASS or CHANGES_REQUESTED. Return PR=9 HEAD=4be4fda6435a987d345de3f2bc81bc7b802a8eb1 VERDICT and REVIEW. Do not edit or merge the PR.",
+  "receipt": "1ed5bb90ccd8159665fd1dc3",
+  "criteria": "Review PR #11 for Issue #10 in rubacoru-code/ai-orchestrator-public-ci-stand at HEAD 1fed99648b1cac7b621debd105a442efd2dd45a3. Check the diff, exact CI run and issue criteria. Add a native COMMENT review marked DOT-06 PR #11 HEAD 1fed99648b1cac7b621debd105a442efd2dd45a3. Return PR=<number> HEAD=<sha> VERDICT=<verdict> REVIEW=<URL>. Do not merge.",
   "agent_count": 1,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-06-c68ce09e311975f3",
+    "job_id": "DOT-06-fda78baec1ba1637",
     "status": "completed",
-    "receipt": "40833e20bc4c4bdd7912e5e6",
+    "receipt": "1ed5bb90ccd8159665fd1dc3",
     "summary": "Replace with conclusion"
   }
 }

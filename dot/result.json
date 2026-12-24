@@ -1,17 +1,4 @@
 {
-  "peak": 1,
-  "route": "dot_internal",
-  "total": null,
-  "agents": [
-    {
-      "role": "lead",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "A: PASS. Verified README commands and success criteria against workflow, base validator and fixture; confirmed README-only scope and passing CI for exact head. start=unknown end=unknown."
-    }
-  ],
-  "job_id": "DOT-06-c68ce09e311975f3",
-  "status": "completed",
-  "receipt": "40833e20bc4c4bdd7912e5e6",
-  "summary": "PR=9 HEAD=4be4fda6435a987d345de3f2bc81bc7b802a8eb1 VERDICT=PASS REVIEW=https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/pull/9#pullrequestreview-6501319404. Native COMMENT review published once and verified. A independently confirmed Issue #8, README-only diff, exact commands and success behavior against base validator/fixture and workflow; CI run 51667327460 and fixture validation succeeded. No code/tests executed. start_utc=unknown; peak=1 observed RUNNING registry.",
-  "nonce": "3dd0f033db1258bafe5dcfa4"
+  "job_id": "DOT-06-fda78baec1ba1637",
+  "status": "awaiting_result"
 }
