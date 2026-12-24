@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-astra",
+  "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
+  "title": "Synthetic arithmetic batch 09",
+  "effort": "ultra",
+  "job_id": "DOT-09-b9bd772293d9a108",
+  "status": "ready",
+  "receipt": "9e116b7c81c06f61f08dc79c",
+  "criteria": "Use exactly six internal GPT-6.2 Astra Ultra agents including lead A. Assign B-F concurrently if possible. No separate ChatGPT, Work, Codex, code, PR or retries. Each agent sums one row and writes its label and sum in result. In summary include all six label=sum pairs like A=123, separated by spaces. Include actual work start as start_utc=ISO8601 if observed, otherwise start_utc=unknown. Set total to the sum of all rows. A=290+239+463 B=327+258+452 C=364+277+441 D=401+296+430 E=438+315+419 F=475+334+408",
+  "agent_count": 6,
+  "response_template": {
+    "peak": null,
+    "route": "dot_internal",
+    "total": null,
+    "agents": [
+      {
+        "role": "lead",
+        "model": "GPT-6.2 Astra Ultra",
+        "result": "Replace with result"
+      }
+    ],
+    "job_id": "DOT-09-b9bd772293d9a108",
+    "status": "completed",
+    "receipt": "9e116b7c81c06f61f08dc79c",
+    "summary": "Replace with conclusion"
+  }
+}
