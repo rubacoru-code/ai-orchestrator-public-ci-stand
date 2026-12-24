@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "Synthetic arithmetic batch 09",
+  "title": "Concurrent arithmetic batch 09",
   "effort": "ultra",
-  "job_id": "DOT-09-b9bd772293d9a108",
+  "job_id": "DOT-09-910295fa02c4de20",
   "status": "ready",
-  "receipt": "9e116b7c81c06f61f08dc79c",
-  "criteria": "Use exactly six internal GPT-6.2 Astra Ultra agents including lead A. Assign B-F concurrently if possible. No separate ChatGPT, Work, Codex, code, PR or retries. Each agent sums one row and writes its label and sum in result. In summary include all six label=sum pairs like A=123, separated by spaces. Include actual work start as start_utc=ISO8601 if observed, otherwise start_utc=unknown. Set total to the sum of all rows. A=290+239+463 B=327+258+452 C=364+277+441 D=401+296+430 E=438+315+419 F=475+334+408",
+  "receipt": "743dcb959d9faf7e5433017c",
+  "criteria": "Exactly six real internal GPT-6.2 Astra Ultra agents including lead A. Dispatch B-F concurrently before solving A. Each sums one row and cross-checks it. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. In each agents[].result put label=sum and observed UTC work times in this format: A=123 start=YYYY-MM-DDThh:mm:ss.sssZ end=YYYY-MM-DDThh:mm:ss.sssZ source=runtime. Use start=unknown end=unknown source=unknown for unavailable telemetry. Never estimate or invent timestamps. In summary include all six label=sum pairs separated by spaces and actual job start_utc=ISO8601Z or start_utc=unknown. Set total to grand sum. Report measured concurrent peak or null, never infer from team size. Use response_template plus nonce per subscription. A: 849+211+341+200+745+740+703+664 B: 116+552+691+917+730+251+885+743 C: 369+327+875+701+321+127+286+466 D: 233+171+718+154+951+393+471+921 E: 162+113+114+490+752+523+987+334 F: 237+921+339+235+250+178+842+728",
   "agent_count": 6,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-09-b9bd772293d9a108",
+    "job_id": "DOT-09-910295fa02c4de20",
     "status": "completed",
-    "receipt": "9e116b7c81c06f61f08dc79c",
+    "receipt": "743dcb959d9faf7e5433017c",
     "summary": "Replace with conclusion"
   }
 }
