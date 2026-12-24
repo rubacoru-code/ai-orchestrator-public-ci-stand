@@ -1,4 +1,12 @@
 {
+  "peak": null,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [],
   "job_id": "DOT-08-02ba223ccefcdfde",
-  "status": "awaiting_result"
+  "status": "blocked",
+  "receipt": "093653ac11bf0a01175fc2fa",
+  "summary": "The job was validated but not executed; the required model and effort of the native Dot lead could not be verified.",
+  "nonce": "c6aecb8f6ea4dbeb0236a939",
+  "reason": "Cannot confirm that the Dot lead itself runs GPT-6.2 Astra Ultra as required; no agents launched or model substituted."
 }
