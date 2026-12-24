@@ -1,12 +1,4 @@
 {
-  "peak": null,
-  "route": "dot_internal",
-  "total": null,
-  "agents": [],
-  "job_id": "DOT-04-7d8d4a561fabc1c4",
-  "status": "blocked",
-  "receipt": "44a46e41d938f7aa67483770",
-  "reason": "Six subagents launched. B and F supplied preliminary calculations but their final turns failed with platform error Invalid prompt. Their results cannot count as completed. No retries or substitutions were made.",
-  "summary": "READY=ABCDEF. start_utc=2026-12-24T14:54:59Z (A's observed work start). Independently verified all available calculations. A=117: earliest finishes 18,53,41,81,74,80,105,117; critical path setup-stage-sound-rehearsal-opening prep. B=17 (provisional): packs 6+4+4+3; remaining stock 24,23,56,13. C=5: groups (13+7),(12+8),(11+9),(10+6+4),(6+5+4+3+2), each 20 kg; total 100 kg establishes minimum five groups. D=382: 72+63+56+125+66; L cancelled. E=65: median 13, nearest-rank p90 28, 13/20 within 15 minutes. F=36 (provisional): tables 10+8+12+6; empty seats 7+8+2+6=23. Reported UTC intervals on 2026-12-24: A 14:54:59–14:55:02; B 14:55:03–14:55:07; C 14:55:08–14:55:11; D 14:55:13–14:55:16; E 14:55:17–14:55:20; F 14:55:21–14:55:24. A's interval clock-observed; B–F intervals agent-reported, not independently monitored. Phase-one snapshots showed only each newly spawned agent running, previous agents READY; no assignment calculations then. GO dispatched sequentially without waiting after pre-release clock 14:54:52Z. Snapshot immediately after last dispatch showed D,E,F RUNNING; D had already reported completion. Clock after snapshot approximately 14:55:29Z. All subsequently finished or errored. Registry status does not establish calculation overlap. Actual start skew and work peak unknown; lead review excluded.",
-  "nonce": "4673f52435718b99bff0027c"
+  "job_id": "DOT-04-7fafdebcb4c7b0f2",
+  "status": "awaiting_result"
 }
