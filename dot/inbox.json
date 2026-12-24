@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "Concurrent arithmetic batch 08",
+  "title": "Staffing audit batch 08",
   "effort": "ultra",
-  "job_id": "DOT-08-02ba223ccefcdfde",
+  "job_id": "DOT-08-ee4944deb230d22c",
   "status": "ready",
-  "receipt": "093653ac11bf0a01175fc2fa",
-  "criteria": "Exactly six real internal GPT-6.2 Astra Ultra agents including lead A. Dispatch B-F concurrently before solving A. Each sums one row and cross-checks it. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. In each agents[].result put label=sum and observed UTC work times in this format: A=123 start=YYYY-MM-DDThh:mm:ss.sssZ end=YYYY-MM-DDThh:mm:ss.sssZ source=runtime. Use start=unknown end=unknown source=unknown for unavailable telemetry. Never estimate or invent timestamps. In summary include all six label=sum pairs separated by spaces and actual job start_utc=ISO8601Z or start_utc=unknown. Set total to grand sum. Report measured concurrent peak or null, never infer from team size. Use response_template plus nonce per subscription. A: 974+518+667+294+626+395+629+130 B: 216+336+289+677+134+520+423+387 C: 638+433+461+815+479+222+619+809 D: 379+657+801+739+866+840+289+152 E: 725+211+582+772+860+165+160+471 F: 133+257+159+777+689+923+837+383",
+  "receipt": "11314ad7c2a724e4075fc47c",
+  "criteria": "Synthetic staffing audit. Dot only dispatches. Launch six distinct internal GPT-6.2 Astra Ultra subagents A (lead) and B-F promptly in parallel. Give each its complete assignment in its FIRST message; begin work immediately. No readiness phase, start signal, later messages to agents, retries, replacements or nested agents. A owns A and provides the verification rule for the team in its single answer. Each independently completes and verifies its own work. No code, external jobs, paid APIs or artificial delays. Target 3-5 minutes of substantive work per person. Finish when verified.\nEach letter has THREE independent 8 by 8 shift cost matrices separated by spaces. Slash separates rows. Each digit is one cost. Assign each worker (row) to one distinct shift (column 1-8) minimizing total cost. For EACH matrix give:\n1. Optimal permutation of columns in row order as eight digits, and cost.\n2. Cheapest DIFFERENT permutation and cost (ties allowed). Check by excluding each chosen edge in turn and minimizing across exclusions or equivalent exact method.\n3. Certify the optimum with integer row and column potentials u,v: every u_i+v_j <= cost_ij and equality for selected cells. Verify all cells and both totals independently.\nEach result under 400 chars: letter=sum of THREE optimal costs, then three lines in order formatted perm:cost alt:cost u=comma-list v=comma-list. Include actual work start/end UTC if available else unknown.\nDot passively observe registry immediately after each launch, during work and at completions. Record ordered RUNNING sets, source, UTC work intervals if available and individual final states/errors even if blocked. Exclude waiting, queued, dispatch and review. Never invent times or infer computational overlap from RUNNING. Use response_template plus nonce. Summary under 2000 chars with outcomes, observations and A=sum B=sum etc. Total=sum of six subtotals. Peak observed or null. Preserve partial evidence in summary on failure.\nUse actual UTC timestamps with date and seconds for EVERY agent when available, record the source and uncertainty. Record snapshot UTC if available. Preserve completed labels and errors even if blocked; never count a preliminary answer as completed.\nA 48626169/35494466/85857489/14523533/82617189/55266526/17775755/35968361 63276133/96881194/14553358/58969346/46644828/14994165/58237911/52225743 16281459/38672176/85568812/14797368/93884814/17658528/87418477/77614912\nB 95488638/48819416/62361461/55679624/21838464/81265348/26868886/75696378 44662134/32575936/54734759/44792688/67225486/21698293/44391975/74535541 96987426/78269488/19656723/39786646/65473138/43368772/21693844/21499288\nC 47674656/76432684/99748457/89615239/26858236/79779982/21418771/34183973 23521416/75957984/18822414/94722427/94169313/85521449/74627797/16771963 21228995/57766233/84258272/37359616/97732987/12654884/24956731/34117619\nD 78931224/24113319/37268941/72546985/96599472/73421882/99735167/98342867 62427667/68229298/16767463/55644397/81295651/98383631/79558492/74774158 95319466/86249376/63145738/25896244/56723785/68847485/56819498/56936974\nE 45661932/17328826/26984845/32127921/94572385/99285584/89929743/25369339 97817349/91581558/14328456/59242635/13715212/33516637/39366376/96619243 47422144/45368172/96196647/39849654/37314776/24811993/76249973/79324641\nF 68273251/33797562/35453166/12274222/88654766/84552448/76249726/28955118 17357782/73778453/58415526/66524632/72614878/84921992/89857925/75976124 43923526/61649618/72486638/92259593/21683841/14358361/99345734/44445835",
   "agent_count": 6,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-08-02ba223ccefcdfde",
+    "job_id": "DOT-08-ee4944deb230d22c",
     "status": "completed",
-    "receipt": "093653ac11bf0a01175fc2fa",
+    "receipt": "11314ad7c2a724e4075fc47c",
     "summary": "Replace with conclusion"
   }
 }
