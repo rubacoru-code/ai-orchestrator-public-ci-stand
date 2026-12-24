@@ -1,4 +1,18 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": 5496,
+  "agents": [
+    {"role": "lead", "model": "GPT-6.2 Astra Ultra", "result": "A=860: 731 - 85 + 214 = 860. Independently checked B=955, C=744, D=793, E=1175, F=969; grand total 5496."},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "B=955: 409 + 673 - 127 = 955."},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "C=744: 987 - 321 + 78 = 744."},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "D=793: 512 + 614 - 333 = 793."},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "E=1175: 301 - 82 + 956 = 1175."},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "F=969: 127 + 553 + 289 = 969."}
+  ],
   "job_id": "DOT-08-e48929fa3a4a700e",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "fe9c14b21d8261610d77d79b",
+  "summary": "PANELCHECK: all six row sums independently verified; grand total is 5496 (860 + 955 + 744 + 793 + 1175 + 969). Observed peak from state snapshots: 1.",
+  "nonce": "30c69b0867650212942beada"
 }
