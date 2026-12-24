@@ -1,4 +1,17 @@
 {
   "job_id": "DOT-08-E2E-001",
-  "status": "awaiting_result"
+  "receipt": "f0e6098e02205c456b822b31",
+  "route": "dot_internal",
+  "status": "completed",
+  "summary": "c083814e856dabf9c4a07c96",
+  "total": 14088,
+  "peak": 1,
+  "agents": [
+    {"role": "lead", "model": "GPT-6.2 Astra Ultra", "result": "A=2638"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "B=3602"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "C=2851"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "D=758"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "E=2271"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "F=1968"}
+  ]
 }
