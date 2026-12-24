@@ -1,4 +1,42 @@
 {
+  "peak": 4,
+  "route": "dot_internal",
+  "total": 289,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A=46 start=unknown end=unknown\n21835467:12 41835267:12 u=1,2,1,1,1,2,1,1 v=0,1,0,1,0,0,0,0\n84765231:17 86745231:17 u=5,2,1,2,2,1,1,2 v=0,0,0,0,0,1,0,0\n65218347:17 75218346:18 u=1,1,1,3,3,1,2,2 v=1,1,0,0,0,0,1,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "B=49 start=unknown end=2026-12-24T16:18:12Z\n47218536:18 57214836:18 u=3,1,1,2,4,1,1,2 v=0,0,0,0,2,0,0,1\n26578413:17 64528713:17 u=3,2,1,6,1,1,2,2 v=-1,-2,1,0,0,0,0,1\n38471652:14 32175864:15 u=1,3,1,1,1,1,1,2 v=0,0,0,2,0,0,0,1"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "C=48 start=2026-12-24T16:17:57Z end=2026-12-24T16:18:26Z\n42318675:21 42618375:21 u=1,2,1,3,2,2,5,4 v=1,0,0,1,-1,1,-1,0\n36784215:13 46785231:13 u=1,1,1,0,1,1,2,1 v=0,0,2,0,1,1,0,1\n31457682:14 81453672:15 u=1,2,4,1,3,1,2,2 v=0,-1,0,-2,0,1,0,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "D=50 start=unknown end=2026-12-24T16:18:31Z\n53264178:18 53164728:18 u=2,1,1,3,2,4,1,2 v=0,1,0,0,1,0,0,0\n73861524:15 13867524:16 u=1,0,1,1,1,1,1,3 v=3,1,1,0,1,0,0,0\n51247683:17 61247583:17 u=2,1,3,1,2,1,3,1 v=0,0,0,1,1,0,1,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "E=51 start=unknown end=2026-12-24T16:18:47Z\n17368254:18 17683254:18 u=1,2,2,2,3,2,1,3 v=0,1,0,1,0,0,1,-1\n41786325:15 41726358:16 u=2,2,1,2,1,1,1,1 v=0,1,2,0,0,0,0,1\n74168532:18 14768532:19 u=4,2,1,2,4,2,1,1 v=0,1,0,0,0,0,0,0"
+    },
+    {
+      "role": "executor",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "F=45 start=2026-12-24T16:18:31Z end=2026-12-24T16:18:55Z\n36741825:12 36712485:12 u=1,2,1,2,1,0,0,1 v=0,1,0,1,0,0,0,2\n83251674:16 83251476:16 u=1,2,4,2,1,1,2,2 v=0,0,0,0,0,1,0,0\n65412378:17 65132478:18 u=2,1,2,2,1,2,-1,2 v=2,0,2,0,0,0,2,0"
+    }
+  ],
   "job_id": "DOT-04-ec28926d9627ae45",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "7e753431b031f27f54d02a0f",
+  "summary": "A=46 B=49 C=48 D=50 E=51 F=45. Total=289. start_utc=unknown. Six distinct native Dot launches with gpt-6.2-astra/ultra, A lead and B–F executors; all six final states completed. No subsequent messages, readiness phase, nesting or retries. Registry snapshots immediately after launches, followed by dispatcher UTC clock readings (2026-12-24, approximate snapshot times): afterA=A 16:17:36Z; afterB=AB 16:17:47Z; afterC=ABC 16:17:58Z; afterD=BCD 16:18:07Z; afterE=BCDE 16:18:19Z; afterF=CDEF 16:18:32Z. Later DEF 16:18:36Z, EF 16:18:44Z, EF 16:18:53Z, F 16:18:58Z, then none. Observed peak=4 RUNNING registry states; exact computation overlap and maximum unknown. Root and finished agents excluded. Agent report clocks supply dates/seconds where observed; not independently monitored. A reported no clock reading, B/D/E only end, C/F both. A's verification rule: check distinct permutations each containing 1–8, both costs, all 64 dual inequalities, equality on chosen edges and dual sum=optimum; prove alternate lower bound when not tied. Agents each reported their own certificate feasibility, costs, and exact alternative via tie or tight matching uniqueness and integrality. A provided rule, not second review of B–F (per no-later-messages requirement). Dispatcher assembled reported subtotals. No Work/Codex/PC/code/paid API, Plus usage not measured.",
+  "nonce": "0190da6faa309e51700272f7"
 }
