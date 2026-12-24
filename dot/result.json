@@ -1,42 +1,4 @@
 {
-  "peak": 2,
-  "route": "dot_internal",
-  "total": 26918,
-  "agents": [
-    {
-      "role": "lead",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "A=4798 start=unknown end=unknown source=unknown"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "B=5727 start=unknown end=unknown source=unknown"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "C=3827 start=unknown end=unknown source=unknown"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "D=4081 start=unknown end=unknown source=unknown"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "E=4016 start=unknown end=unknown source=unknown"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "F=4469 start=unknown end=unknown source=unknown"
-    }
-  ],
-  "job_id": "DOT-04-09ed7a201bb0c5a0",
-  "status": "completed",
-  "receipt": "630c8c5d7e07bd9a215ead7c",
-  "summary": "A=4798 B=5727 C=3827 D=4081 E=4016 F=4469 start_utc=unknown. Все шесть сумм и общий итог проверены. Одновременно наблюдались два агента; фактический пик мог быть выше. Модель и уровень указаны по параметрам запуска, отдельной телеметрии модели нет.",
-  "nonce": "9dc6c72a3fb725681fcb1253"
+  "job_id": "DOT-04-b4c0de6e2ac4973b",
+  "status": "awaiting_result"
 }

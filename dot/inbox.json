@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "Concurrent arithmetic batch 04",
+  "title": "Six concurrent arithmetic checks",
   "effort": "ultra",
-  "job_id": "DOT-04-09ed7a201bb0c5a0",
+  "job_id": "DOT-04-b4c0de6e2ac4973b",
   "status": "ready",
-  "receipt": "630c8c5d7e07bd9a215ead7c",
-  "criteria": "Exactly six real internal GPT-6.2 Astra Ultra agents including lead A. Dispatch B-F concurrently before solving A. Each sums one row and cross-checks it. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. In each agents[].result put label=sum and observed UTC work times in this format: A=123 start=YYYY-MM-DDThh:mm:ss.sssZ end=YYYY-MM-DDThh:mm:ss.sssZ source=runtime. Use start=unknown end=unknown source=unknown for unavailable telemetry. Never estimate or invent timestamps. In summary include all six label=sum pairs separated by spaces and actual job start_utc=ISO8601Z or start_utc=unknown. Set total to grand sum. Report measured concurrent peak or null, never infer from team size. Use response_template plus nonce per subscription. A: 148+875+953+510+662+611+360+679 B: 653+483+972+813+221+878+740+967 C: 617+142+431+678+206+763+486+504 D: 406+820+230+862+218+880+482+183 E: 130+817+606+164+934+212+249+904 F: 963+191+749+180+604+783+690+309",
+  "receipt": "f13b842629df5c5f469169ab",
+  "criteria": "DOT-04 v2. Dot is dispatcher only, outside the six. Launch six separate internal GPT-6.2 Astra Ultra subagents in one concurrent batch if possible: A lead, B-F executors. Each independently sums its assigned row, cross-checks by grouping and reports 3 subtotals of 6 consecutive numbers. A also verifies team totals after collecting answers. Use launch settings, no check of dispatcher model. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. Observe runtime states immediately after dispatch and while agents work if available. In summary include all six label=sum pairs like A=123 separated by spaces, number of actual launches, observed simultaneous RUNNING label sets with UTC or relative times, evidence source and limits. Exclude queued, waiting, idle and finished. Set peak to max observed running count or null. Never infer from team size. For each agents[].result write label=sum, subtotals, and actual work start and end as start=ISO8601Z end=ISO8601Z with source or unknown if unavailable. No invented measurements. Use total for grand sum. Use response_template plus nonce per subscription. A: 610,204,538,943,944,387,914,685,913,502,594,428,292,416,911,786,550,292 B: 228,832,792,765,176,873,368,794,209,640,824,113,949,775,606,866,175,405 C: 110,783,197,262,396,636,337,638,512,270,579,466,499,773,374,119,507,258 D: 710,484,909,267,734,201,875,573,354,443,379,417,406,620,852,629,593,927 E: 918,444,716,484,819,665,857,865,154,708,534,211,108,782,810,543,284,397 F: 688,979,684,417,748,152,697,102,711,686,775,935,371,490,305,731,230,437",
   "agent_count": 6,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-04-09ed7a201bb0c5a0",
+    "job_id": "DOT-04-b4c0de6e2ac4973b",
     "status": "completed",
-    "receipt": "630c8c5d7e07bd9a215ead7c",
+    "receipt": "f13b842629df5c5f469169ab",
     "summary": "Replace with conclusion"
   }
 }
