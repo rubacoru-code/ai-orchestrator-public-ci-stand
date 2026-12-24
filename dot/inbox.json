@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "[DOT ISSUE PR PILOT] BUILD",
+  "title": "[DOT ISSUE PR QUEUE] BUILD",
   "effort": "ultra",
-  "job_id": "DOT-03-4bfa25589891b17b",
+  "job_id": "DOT-03-afa03c53c6c75a5d",
   "status": "ready",
-  "receipt": "2cc4f97f5206ff13286a3855",
-  "criteria": "Issue #8 in rubacoru-code/ai-orchestrator-public-ci-stand. Read the live issue and inspect main. Change only README.md in dot/issue-pr-pilot-8. Open a single PR against main, referencing Closes #8. Return PR=<number> HEAD=<sha>. Do not merge.",
+  "receipt": "e9a8e67453509fd51ccca5ff",
+  "criteria": "Issue #10 in rubacoru-code/ai-orchestrator-public-ci-stand. From main, change only tools/README.md on dot/issue-pr-pilot-10. Open one PR to main with Closes #10. Return PR=<number> HEAD=<sha>. Do not merge.",
   "agent_count": 1,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-03-4bfa25589891b17b",
+    "job_id": "DOT-03-afa03c53c6c75a5d",
     "status": "completed",
-    "receipt": "2cc4f97f5206ff13286a3855",
+    "receipt": "e9a8e67453509fd51ccca5ff",
     "summary": "Replace with conclusion"
   }
 }
