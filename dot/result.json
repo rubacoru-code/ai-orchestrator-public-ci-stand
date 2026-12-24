@@ -1,4 +1,18 @@
 {
+  "peak": 5,
+  "route": "dot_internal",
+  "total": 303,
+  "agents": [
+    {"role": "lead", "model": "GPT-6.2 Astra Ultra", "result": "A=49\n63254718:18 65274318:18 u=2,4,5,3,2,2,3,1 v=-2,0,0,-1,0,-1,0,0\n35147682:16 35267184:16 u=2,2,4,6,4,4,1,2 v=-3,0,0,0,-1,-3,-2,0\n35862147:15 35762148:15 u=1,2,3,4,3,4,3,3 v=-3,0,1,-2,0,-1,-2,-1\nstart=2026-12-24T16:17:43Z end=2026-12-24T16:18:16Z source=clock"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "B=52\n74582316:17 34578216:18 u=3,1,-1,2,1,1,2,3 v=0,0,1,0,2,0,0,2\n67413258:16 67423158:17 u=1,1,3,2,2,0,1,1 v=2,1,0,0,0,0,2,0\n73416852:19 73415826:20 u=2,2,1,3,1,2,1,1 v=0,0,0,4,2,0,0,0\nstart=2026-12-24T16:17:53Z end=2026-12-24T16:18:16Z source=clock"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "C=46\n15746823:18 15647823:18 u=4,2,4,1,2,2,1,1 v=0,0,0,0,0,0,1,0\n28763541:17 48763521:18 u=1,3,1,2,1,1,2,1 v=0,2,0,0,0,2,0,1\n26375184:11 16375284:13 u=1,2,2,1,2,1,1,1 v=0,0,0,0,0,0,0,0\nstart=2026-12-24T16:17:59Z end=2026-12-24T16:18:22Z source=clock"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "D=55\n71328465:15 57128463:15 u=2,1,2,2,3,2,1,3 v=1,0,0,0,-1,0,0,-1\n43152786:16 24153786:17 u=2,2,1,3,1,1,2,1 v=0,0,0,0,1,0,2,0\n23715648:24 73215648:25 u=3,2,1,2,2,4,3,3 v=0,2,0,-2,1,0,2,1\nstart=2026-12-24T16:18:07Z end=2026-12-24T16:18:33Z source=clock"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "E=50\n87125346:17 57182346:17 u=1,1,2,0,2,2,2,2 v=0,2,0,0,0,1,1,1\n45137268:15 42158736:15 u=3,1,1,2,1,3,3,2 v=0,0,0,-2,0,0,0,1\n62714538:18 76314528:18 u=2,2,2,3,1,1,3,1 v=0,3,-1,0,0,-1,2,0\nstart=2026-12-24T16:18:15Z end=2026-12-24T16:18:39Z source=clock"},
+    {"role": "executor", "model": "GPT-6.2 Astra Ultra", "result": "F=51\n82614537:16 81624537:17 u=1,2,1,1,4,2,2,1 v=0,1,0,1,0,0,0,0\n12384576:15 18432576:16 u=0,3,1,2,1,1,2,1 v=1,0,3,0,0,0,0,0\n57238641:20 47238651:20 u=1,1,2,2,1,0,3,3 v=1,0,0,1,2,3,0,0\nstart=2026-12-24T16:18:24Z end=2026-12-24T16:18:46Z source=clock"}
+  ],
   "job_id": "DOT-08-ee4944deb230d22c",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "11314ad7c2a724e4075fc47c",
+  "summary": "A=49 B=52 C=46 D=55 E=50 F=51; total=303. All six final answers received, no agent errors. 18 distinct-worker assignment pairs and dual certificates returned; Dot checked costs, subtotals and dual sums. Lead verification rule: u_i=min_j(c_ij-v_j); verify selected equality and distinct permutations; a tied alternative reaching sum(u)+sum(v) is optimal too. For a higher alternative, use the minimum over excluded chosen edges. start_utc=2026-12-24T16:17:00.601110Z (observed Dot run start). Ordered RUNNING registry snapshots after launches and during completion: A, AB, ABC, ABCD, ABCDE, CDEF, DEF, empty. Observed peak 5; registry states not exact computational overlap. Exact snapshot UTC unavailable; root clock observation at 16:18:28 UTC followed C completion and at 16:18:50 UTC followed remaining completions, 2026-12-24. Agent start/end from their own UTC clock observations to seconds, not exact runtime telemetry; all completed A-F, no replacements, retries, or nested teams.",
+  "nonce": "59f7677f00dddb5777eb27ce"
 }
