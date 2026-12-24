@@ -1,4 +1,12 @@
 {
+  "peak": null,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [],
   "job_id": "DOT-05-f1659f2f24955855",
-  "status": "awaiting_result"
+  "status": "blocked",
+  "receipt": "598df0b6a4ef6a6970fb6a2f",
+  "summary": "Required lead model and reasoning effort could not be verified.",
+  "reason": "The current Dot lead's model and Ultra effort are not exposed for verification; the required six-agent configuration cannot be guaranteed.",
+  "nonce": "3785068099db751941436ab2"
 }
