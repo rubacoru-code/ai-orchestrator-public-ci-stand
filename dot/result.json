@@ -1,4 +1,12 @@
 {
+  "peak": null,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [],
   "job_id": "DOT-04-06f42c60f19df350",
-  "status": "awaiting_result"
+  "status": "blocked",
+  "receipt": "71ad2cbb17f932c4a946d924",
+  "reason": "Запущены 6 из 6 внутренних субагентов с параметрами gpt-6.2-astra/ultra. После общего GO этапы A и C завершились ошибкой платформы: Invalid prompt: your prompt was flagged as potentially violating our usage policy. Итоговый аудит руководителя не завершён; повтор и подмена запрещены. Незавершённые работы остановлены.",
+  "summary": "READY=ABCDEF, шесть отдельных идентичностей; данные до GO не передавались. Снимки при подготовке: после A running=A, после B running=B (A READY), после C running=C (AB READY), после D running=D (ABC READY), после E running=E (ABCD READY), после F running=F (ABCDE READY); затем ABCDEF READY. Это только подготовка, не вычисления. Нативного broadcast не было; единый GO передан последовательными продолжениями тех же шести агентов без ожидания результатов, перед началом отправки часы 14:44:24 UTC, непосредственно после последней отправки снимок running=ABCDEF (часы 14:45:18 UTC); следующий снимок running=ABCDEF. При завершении B и ошибке A снимок running=CDEF, при ошибке C — DEF. Реестр подтверждает одновременно шесть запущенных рабочих состояний после GO, не независимое измерение фактических вычислений; фактический разрыв стартов и точный start_utc неизвестны. В blocked поле peak=null по протоколу. Повторных запусков нет.",
+  "nonce": "795c2b419e34c02c72d5ab62"
 }
