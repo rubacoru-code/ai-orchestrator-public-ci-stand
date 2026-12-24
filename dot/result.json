@@ -1,4 +1,17 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A: Prepared tools/README.md only, statically verified both modes, JSON output fields and exit handling against helper on main. No code or tests executed. start=2026-12-24T21:49:48Z end=2026-12-24T21:49:50Z (agent clock)."
+    }
+  ],
   "job_id": "DOT-03-afa03c53c6c75a5d",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "e9a8e67453509fd51ccca5ff",
+  "summary": "PR=11 HEAD=1fed99648b1cac7b621debd105a442efd2dd45a3 start_utc=2026-12-24T21:49:48Z (lead clock)",
+  "nonce": "e8c755003234d207ab6bb5dc"
 }
