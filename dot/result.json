@@ -1,11 +1,4 @@
 {
-  "job_id": "DOT-06-145a982da199effc",
-  "receipt": "f0aa84b00e5ac48875db0bcd",
-  "route": "dot_internal",
-  "nonce": "42a3943c23ab0d0ad42f5b33",
-  "status": "blocked",
-  "reason": "Cannot verify or select GPT-6.2 Astra Ultra for the lead's current Dot execution; exact six-agent model requirement cannot be guaranteed.",
-  "agents": [],
-  "total": null,
-  "peak": null
+  "job_id": "DOT-06-0a6bda7a3ed5f0fe",
+  "status": "awaiting_result"
 }
