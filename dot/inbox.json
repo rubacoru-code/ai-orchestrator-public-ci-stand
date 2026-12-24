@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "Six concurrent arithmetic checks",
+  "title": "Six concurrent matrix audits",
   "effort": "ultra",
-  "job_id": "DOT-04-b4c0de6e2ac4973b",
+  "job_id": "DOT-04-837852547aea0239",
   "status": "ready",
-  "receipt": "f13b842629df5c5f469169ab",
-  "criteria": "DOT-04 v2. Dot is dispatcher only, outside the six. Launch six separate internal GPT-6.2 Astra Ultra subagents in one concurrent batch if possible: A lead, B-F executors. Each independently sums its assigned row, cross-checks by grouping and reports 3 subtotals of 6 consecutive numbers. A also verifies team totals after collecting answers. Use launch settings, no check of dispatcher model. No simulation, code, separate ChatGPT, Work, Codex, paid APIs or retries. Observe runtime states immediately after dispatch and while agents work if available. In summary include all six label=sum pairs like A=123 separated by spaces, number of actual launches, observed simultaneous RUNNING label sets with UTC or relative times, evidence source and limits. Exclude queued, waiting, idle and finished. Set peak to max observed running count or null. Never infer from team size. For each agents[].result write label=sum, subtotals, and actual work start and end as start=ISO8601Z end=ISO8601Z with source or unknown if unavailable. No invented measurements. Use total for grand sum. Use response_template plus nonce per subscription. A: 610,204,538,943,944,387,914,685,913,502,594,428,292,416,911,786,550,292 B: 228,832,792,765,176,873,368,794,209,640,824,113,949,775,606,866,175,405 C: 110,783,197,262,396,636,337,638,512,270,579,466,499,773,374,119,507,258 D: 710,484,909,267,734,201,875,573,354,443,379,417,406,620,852,629,593,927 E: 918,444,716,484,819,665,857,865,154,708,534,211,108,782,810,543,284,397 F: 688,979,684,417,748,152,697,102,711,686,775,935,371,490,305,731,230,437",
+  "receipt": "64830cf820cae215b05b52b9",
+  "criteria": "DOT-04 v2. Dot ONLY dispatches. Launch six real internal GPT-6.2 Astra Ultra subagents A-F (A lead, B-F executors), each gets its own matrix immediately. Use requested launch settings. No nested agents, separate ChatGPT, Work, Codex, code, paid API, retries or artificial waits. Target several minutes of useful independent work each. A performs its full audit first, then reviews all results.\nCritical measurement: Immediately after EACH launch A through F take ONE actual internal agent registry snapshot before dispatching next. Do not wait for results between launches. Continue sampling during work at natural checkpoints until completion. In summary include compact ordered observations e.g. afterA=A afterB=AB afterC=AC afterD=? afterE=... afterF=... then later sets with UTC or elapsed seconds if available. Use - for none, ? if unavailable. Include ONLY simultaneously RUNNING labels, excluding queued, waiting, idle, done and Dot. Give source, actual launch count and peak=max observed set size or null. No invented measurements. In each result give actual work start/end UTC if available else unknown.\nEach matrix is 8 rows separated by /. For your matrix compute S total, R 8 row sums, C 8 column sums, W 8 weighted row sums (multiply each cell by its column index 1..8), Q sum of squares of all 64 entries, M largest sum over all 36 contiguous 3x3 windows and P its top-left row,column (1-based, last in row-major order if tied). Cross-check S both ways, W against C, Q by regrouping and M by a second method. In each result use compact format A=number R=a,b,... C=... W=... Q=number M=number P=r,c start=... end=... (own label, max 400 chars). In summary include A=number through F=number for S and set total to sum of six S. Use response_template and nonce. A: 88,90,93,15,57,38,79,93/72,68,64,26,78,49,54,84/35,44,22,96,86,59,20,68/51,58,83,32,15,59,98,74/56,63,20,19,38,76,63,84/40,42,38,12,12,27,72,22/47,29,74,78,60,29,70,44/10,16,73,44,76,18,94,50 B: 35,14,55,63,25,58,94,74/50,66,84,35,10,38,87,54/63,36,87,81,52,18,51,26/79,45,15,59,35,42,12,97/52,62,19,18,93,19,17,76/23,17,50,43,84,50,18,68/38,59,47,68,25,53,11,99/87,25,62,87,47,23,46,76 C: 64,85,74,80,24,80,60,52/60,86,45,59,74,36,20,72/68,62,47,90,51,63,95,58/86,45,11,83,20,84,11,73/49,43,12,97,26,81,66,74/78,50,10,20,52,15,17,95/67,76,50,74,11,31,39,11/75,57,75,95,39,19,82,35 D: 19,63,80,52,83,27,84,58/91,43,14,93,87,32,37,81/74,91,24,27,84,20,19,19/65,67,31,19,83,28,30,32/95,91,75,41,92,19,97,12/80,19,48,39,89,33,28,97/75,94,95,53,48,16,77,15/20,31,19,21,92,38,66,13 E: 21,18,74,52,55,32,44,37/68,86,98,59,89,81,56,98/42,85,54,68,38,98,46,36/90,83,93,53,71,22,66,59/40,43,95,10,53,43,21,27/62,27,50,97,98,79,77,86/24,85,69,80,55,13,67,56/44,92,29,65,77,77,99,54 F: 91,85,91,17,86,39,94,43/41,46,32,88,30,13,48,98/51,51,72,42,94,23,96,12/33,10,99,71,47,57,14,57/27,20,90,49,93,46,15,93/65,69,90,46,74,48,77,25/10,46,92,28,24,43,36,59/90,15,80,53,92,22,84,60",
   "agent_count": 6,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-04-b4c0de6e2ac4973b",
+    "job_id": "DOT-04-837852547aea0239",
     "status": "completed",
-    "receipt": "f13b842629df5c5f469169ab",
+    "receipt": "64830cf820cae215b05b52b9",
     "summary": "Replace with conclusion"
   }
 }
