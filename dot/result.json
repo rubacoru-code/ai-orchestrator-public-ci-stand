@@ -1,42 +1,4 @@
 {
-  "peak": 6,
-  "route": "dot_internal",
-  "total": 284,
-  "agents": [
-    {
-      "role": "lead",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "A=44 start=2026-12-24T16:17:55Z end=2026-12-24T16:18:24Z\n26143587:13 28143576:13 u=1,1,0,1,1,1,1,1 v=1,0,1,0,1,3,0,0\n37421856:16 57421836:19 u=2,2,2,1,1,3,1,1 v=0,0,0,0,0,2,1,0\n75483261:15 56483271:16 u=2,3,4,1,1,2,3,1 v=0,0,0,0,0,-2,0,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "B=44 start=2026-12-24T16:18:02Z end=2026-12-24T16:18:33Z\n45317862:15 14573862:17 u=3,1,3,3,1,2,1,2 v=-1,0,0,0,0,0,0,0\n16247385:15 76241385:16 u=1,3,1,1,2,1,0,2 v=0,0,2,0,0,1,0,1\n63712458:14 64713258:14 u=1,2,1,1,1,2,1,1 v=1,2,0,-1,2,0,0,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "C=55 start=2026-12-24T16:18:08Z end=2026-12-24T16:18:36Z\n53216487:21 53217486:21 u=2,3,2,1,1,2,3,4 v=0,0,2,0,0,1,0,0\n76153842:17 76143852:17 u=3,3,2,2,3,2,2,2 v=-1,1,1,0,0,-2,-1,0\n62874351:17 62875341:18 u=1,1,2,4,2,1,1,3 v=0,0,1,0,0,0,1,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "D=45 start=2026-12-24T16:18:15Z end=2026-12-24T16:18:50Z\n37418652:12 78412653:13 u=2,2,1,1,1,2,1,1 v=1,0,0,0,0,0,-1,1\n27438165:20 67428135:20 u=5,5,4,4,2,1,6,6 v=0,0,-2,-1,-2,-4,-4,0\n78162435:13 48762135:14 u=1,1,1,1,1,4,1,1 v=1,0,0,0,0,0,1,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "E=43 start=2026-12-24T16:18:22Z end=2026-12-24T16:18:47Z\n38752164:16 34752861:16 u=0,0,1,1,3,1,3,1 v=0,2,1,2,0,0,0,1\n21384675:14 21386475:15 u=2,0,2,1,2,2,1,1 v=2,0,0,0,0,0,1,0\n15437862:13 76435812:13 u=2,1,2,1,1,1,2,2 v=0,0,0,0,0,0,1,0"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "F=53 start=2026-12-24T16:18:28Z end=2026-12-24T16:18:48Z\n42351678:18 72351648:18 u=1,1,2,1,2,1,1,4 v=-1,0,1,0,1,0,1,3\n41386275:19 14386275:20 u=4,5,1,1,1,1,1,2 v=0,0,0,1,0,0,0,2\n48571623:16 85471623:17 u=1,1,2,1,1,2,2,1 v=2,0,2,0,0,0,0,1"
-    }
-  ],
-  "job_id": "DOT-06-0a6bda7a3ed5f0fe",
-  "status": "completed",
-  "receipt": "9f67c5a8fe0557fb2aec79fd",
-  "summary": "A=44 B=44 C=55 D=45 E=43 F=53; total=284. start_utc=2026-12-24T16:17:55Z (A's reported work start). Six distinct internal agents launched with requested model/effort; all six completed, no errors or retries. Each supplied three assignments, alternatives and integer duals. A's verification rule: check both permutations/sums, all 64 dual inequalities and equality on chosen cells; cheapest different assignment adds minimum nontrivial cycle cost with arc weights c(i,p(j))-u(i)-v(p(j)). Work timestamps are agent-reported UTC clock readings, second precision, not scheduler telemetry; exact work boundaries uncertain. Registry RUNNING sets after each launch in order: A, AB, ABC, ABCD, ABCDE, ABCDEF (individual snapshot UTC unknown; clock read immediately after last snapshot 2026-12-24T16:18:28Z). During work/completions: BCDEF, BCDEF, DEF (clock read 2026-12-24T16:18:43Z), DF (clock read 2026-12-24T16:18:53Z), empty. Final states A/B/C/D/E/F completed. Peak=6 observed registry RUNNING agents, not inferred from team size; registry lag and agent clock readings do not establish simultaneous computational work. Dot dispatched/collected only; no code used for solving.",
-  "nonce": "81b3dcd641c14e656dc3d947"
+  "job_id": "DOT-06-c68ce09e311975f3",
+  "status": "awaiting_result"
 }
