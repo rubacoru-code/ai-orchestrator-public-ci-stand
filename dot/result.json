@@ -1,4 +1,17 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A: PASS. Checked the README-only diff against the helper on main; the commands, JSON fields and exit-status explanation satisfy Issue #10. Exact-HEAD CI passed the validator, not the helper. start=unknown; end=unknown."
+    }
+  ],
   "job_id": "DOT-06-fda78baec1ba1637",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "1ed5bb90ccd8159665fd1dc3",
+  "summary": "PR=11 HEAD=1fed99648b1cac7b621debd105a442efd2dd45a3 VERDICT=PASS REVIEW=https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/pull/11#pullrequestreview-6501400011. Native COMMENT review with exact ASCII marker published once and verified. A independently confirmed README-only scope and Issue #10 requirements; exact-HEAD CI run 51673172932 passed the fixture validator. Helper CLI and JSON contract reviewed statically, not executed. start_utc=unknown; peak=1 observed RUNNING registry.",
+  "nonce": "3edb2059300fe6125f8df4af"
 }
