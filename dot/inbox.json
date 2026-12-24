@@ -1,12 +1,12 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "DOT-08-PANEL-001: six independent arithmetic checks",
+  "title": "Synthetic arithmetic batch 08",
   "effort": "ultra",
-  "job_id": "DOT-08-e48929fa3a4a700e",
+  "job_id": "DOT-08-4c66504e050d3f5f",
   "status": "ready",
-  "receipt": "fe9c14b21d8261610d77d79b",
-  "criteria": "Exactly six internal agents including one lead. One row per agent A-F, in order. Each sums one list. Start each result with the letter and sum, then give the calculation. Lead independently checks all six. Put the grand sum in total. Include PANELCHECK in summary. Report only observed peak or null. A=[731, -85, 214]; B=[409, 673, -127]; C=[987, -321, 78]; D=[512, 614, -333]; E=[301, -82, 956]; F=[127, 553, 289]",
+  "receipt": "9db6799031301166c47efe53",
+  "criteria": "Use exactly six internal GPT-6.2 Astra Ultra agents including lead A. Assign B-F concurrently if possible. No separate ChatGPT, Work, Codex, code, PR or retries. Each agent sums one row and writes its label and sum in result. In summary include all six label=sum pairs like A=123, separated by spaces. Include actual work start as start_utc=ISO8601 if observed, otherwise start_utc=unknown. Set total to the sum of all rows. A=277+239+465 B=314+258+454 C=351+277+443 D=388+296+432 E=425+315+421 F=462+334+410",
   "agent_count": 6,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-08-e48929fa3a4a700e",
+    "job_id": "DOT-08-4c66504e050d3f5f",
     "status": "completed",
-    "receipt": "fe9c14b21d8261610d77d79b",
+    "receipt": "9db6799031301166c47efe53",
     "summary": "Replace with conclusion"
   }
 }
