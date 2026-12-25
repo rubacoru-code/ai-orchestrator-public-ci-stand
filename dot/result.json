@@ -1,4 +1,17 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A: PASS. Checked the sole changed path and exact Markdown content, including final LF, against Issue #12; verified target main, issue linkage and successful exact-HEAD CI. start=unknown; end=unknown."
+    }
+  ],
   "job_id": "DOT-06-9ebb925af110de64",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "1834996afbea97cf5b2a10d7",
+  "summary": "PR=13 HEAD=75d19f5f7812f8edf6e624bdb0f3a4d9aae9185f VERDICT=PASS REVIEW=https://github.com/rubacoru-code/ai-orchestrator-public-ci-stand/pull/13#pullrequestreview-6510369294. Native COMMENT review published once and verified. Only tools/dot-review-smoke.md changed; exact content including final newline matches Issue #12. Exact HEAD CI run 51844073359 orchestrator-ci passed. PR remains open; no merge, auto-merge, release or deploy. Actual execution route=dot_internal; one native internal lead GPT-6.2 Astra Ultra; no separate ChatGPT, Work, Codex or external task, PC, paid model API or repository code executed. Dot route exclusion from shared ChatGPT/Codex allowance confirmed by OpenAI documentation; per-run counters not measured. start_utc=unknown; peak=1 observed RUNNING registry.",
+  "nonce": "3a4052b59daddfb4e3f4729d"
 }
