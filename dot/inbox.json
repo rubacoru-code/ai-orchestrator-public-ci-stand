@@ -3,10 +3,10 @@
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
   "title": "[DOT ISSUE PR QUEUE] BUILD",
   "effort": "ultra",
-  "job_id": "DOT-03-afa03c53c6c75a5d",
+  "job_id": "DOT-03-13b73e10028bb04e",
   "status": "ready",
-  "receipt": "e9a8e67453509fd51ccca5ff",
-  "criteria": "Issue #10 in rubacoru-code/ai-orchestrator-public-ci-stand. From main, change only tools/README.md on dot/issue-pr-pilot-10. Open one PR to main with Closes #10. Return PR=<number> HEAD=<sha>. Do not merge.",
+  "receipt": "485a9dad4d30f8fe7525af7b",
+  "criteria": "Open owner Issue #12 in rubacoru-code/ai-orchestrator-public-ci-stand. From main, create only tools/dot-review-smoke.md with the exact contents in the Issue. Open one PR from dot/issue-pr-pilot-12 to main with Closes #12. Check for an existing PR before opening it. Return PR=<number> HEAD=<sha>, and state the actual execution route and whether any external task was started. Use one GPT-6.2 Astra Ultra lead through Dot's existing internal subagent capability. Use only native Dot execution and the connected GitHub tools. Do not start a separate ChatGPT, Work or Codex task, use the owner's computer or call any model API. Return blocked before delegation if the internal route without shared Plus allowance usage is unavailable or unconfirmed. Keep the pull request open. Do not enable auto-merge, merge, publish a release or deploy.",
   "agent_count": 1,
   "response_template": {
     "peak": null,
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-03-afa03c53c6c75a5d",
+    "job_id": "DOT-03-13b73e10028bb04e",
     "status": "completed",
-    "receipt": "e9a8e67453509fd51ccca5ff",
+    "receipt": "485a9dad4d30f8fe7525af7b",
     "summary": "Replace with conclusion"
   }
 }
