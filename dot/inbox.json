@@ -1,13 +1,13 @@
 {
   "model": "gpt-6.2-astra",
   "rules": "Only internal Dot. One lead included in count, others executor. No Work, Codex, local PC, code execution or paid APIs. Public result, no secrets. Use null for unknown peak. Repeat agent rows for all agents.",
-  "title": "[DOT ISSUE PR QUEUE] REVIEW",
+  "title": "DOT-06 GitHub delivery check",
   "effort": "ultra",
-  "job_id": "DOT-06-fda78baec1ba1637",
+  "job_id": "DOT-06-169f4430a919c851",
   "status": "ready",
-  "receipt": "1ed5bb90ccd8159665fd1dc3",
-  "criteria": "Review PR #11 for Issue #10 in rubacoru-code/ai-orchestrator-public-ci-stand at HEAD 1fed99648b1cac7b621debd105a442efd2dd45a3. Check the diff, exact CI run and issue criteria. Add a native COMMENT review marked DOT-06 PR #11 HEAD 1fed99648b1cac7b621debd105a442efd2dd45a3. Return PR=<number> HEAD=<sha> VERDICT=<verdict> REVIEW=<URL>. Do not merge.",
-  "agent_count": 1,
+  "receipt": "4120317b2e6c8824f8513e10",
+  "criteria": "Check six independent rows. Each agent A-F adds the two quantities in its own row. A: 117 + 258. B: 413 + 519. C: 727 + 301. D: 604 + 268. E: 397 + 489. F: 822 + 109. Return each row and its sum in its agent result. Lead A checks all six and puts the combined sum as an integer in total. Summary must include the six sums. Use the existing response template and the original Slack nonce. No PR or changes outside the one result file.",
+  "agent_count": 6,
   "response_template": {
     "peak": null,
     "route": "dot_internal",
@@ -19,9 +19,9 @@
         "result": "Replace with result"
       }
     ],
-    "job_id": "DOT-06-fda78baec1ba1637",
+    "job_id": "DOT-06-169f4430a919c851",
     "status": "completed",
-    "receipt": "1ed5bb90ccd8159665fd1dc3",
+    "receipt": "4120317b2e6c8824f8513e10",
     "summary": "Replace with conclusion"
   }
 }
