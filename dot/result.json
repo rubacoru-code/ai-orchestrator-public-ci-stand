@@ -1,42 +1,4 @@
 {
-  "peak": 2,
-  "route": "dot_internal",
-  "total": 5024,
-  "agents": [
-    {
-      "role": "lead",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "A: 117 + 258 = 375. Verified all six rows; combined total 5024, cross-check 3080 + 1944 = 5024. start=2026-12-25T20:07:33Z end=2026-12-25T20:08:12Z (row and synthesis, not continuous)."
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "B: 413 + 519 = 932; check 932 − 519 = 413. start=2026-12-25T20:07:38Z end=2026-12-25T20:07:39Z"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "C: 727 + 301 = 1028; check 1028 − 301 = 727. start=2026-12-25T20:07:42Z end=2026-12-25T20:07:43Z"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "D: 604 + 268 = 872; check 872 − 268 = 604. start=2026-12-25T20:07:46Z end=2026-12-25T20:07:49Z"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "E: 397 + 489 = 886; check 886 − 489 = 397. start=2026-12-25T20:07:49Z end=2026-12-25T20:07:51Z"
-    },
-    {
-      "role": "executor",
-      "model": "GPT-6.2 Astra Ultra",
-      "result": "F: 822 + 109 = 931; check 931 − 109 = 822. start=2026-12-25T20:08:01Z end=2026-12-25T20:08:03Z"
-    }
-  ],
-  "job_id": "DOT-06-169f4430a919c851",
-  "status": "completed",
-  "receipt": "4120317b2e6c8824f8513e10",
-  "summary": "A=375 B=932 C=1028 D=872 E=886 F=931. Lead A verified all six independently and confirmed total=5024. Six distinct internal agents completed their assigned rows; same A continued to synthesis. start_utc=2026-12-25T20:07:33Z (agent-reported UTC). Peak=2 observed registry RUNNING agents (not a measure of computational overlap); times are agent-reported, second precision.",
-  "nonce": "0e1bf1e31023591d698bd88c"
+  "job_id": "DOT-06-9ebb925af110de64",
+  "status": "awaiting_result"
 }
