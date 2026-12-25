@@ -1,0 +1,15 @@
+{
+  "job_id": "DOT-03-1cd517a3bb1afedd",
+  "status": "ready",
+  "project": "rubacoru-code/ai-orchestrator-public-ci-stand",
+  "receipt": "4ddaff977ca48ead7433aaac",
+  "operation": {
+    "kind": "probe"
+  },
+  "agent_count": 0,
+  "response_template": {
+    "job_id": "DOT-03-1cd517a3bb1afedd",
+    "status": "verified",
+    "receipt": "4ddaff977ca48ead7433aaac"
+  }
+}
