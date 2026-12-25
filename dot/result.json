@@ -1,4 +1,6 @@
 {
   "job_id": "DOT-03-dc07b799ece7fb54",
-  "status": "awaiting_result"
+  "status": "verified",
+  "receipt": "1a4cab1ce7ca6b297cd9d9d5",
+  "nonce": "5b5cd785ba763bf0dd867191"
 }
