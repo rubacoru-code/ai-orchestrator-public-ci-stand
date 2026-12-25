@@ -1,4 +1,17 @@
 {
+  "peak": 1,
+  "route": "dot_internal",
+  "total": null,
+  "agents": [
+    {
+      "role": "lead",
+      "model": "GPT-6.2 Astra Ultra",
+      "result": "A: Prepared and statically verified exact tools/dot-review-smoke.md content, one blank line and one final newline, per Issue #12. No other changes or tests. start=2026-12-25T20:31:57Z end=2026-12-25T20:31:59Z (agent clock)."
+    }
+  ],
   "job_id": "DOT-03-13b73e10028bb04e",
-  "status": "awaiting_result"
+  "status": "completed",
+  "receipt": "485a9dad4d30f8fe7525af7b",
+  "summary": "PR=13 HEAD=75d19f5f7812f8edf6e624bdb0f3a4d9aae9185f start_utc=2026-12-25T20:31:57Z (lead clock). Route: native Dot internal helper; no separate ChatGPT, Work, Codex, owner PC or model API task started; no usage measurement. PR open, not merged.",
+  "nonce": "cf1bd8f327ab50ced125268f"
 }
